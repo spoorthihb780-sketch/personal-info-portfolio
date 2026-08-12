@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spoorthi | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Spoorthi.</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="intro">Hello, I'm</p>
+
+            <h1>Spoorthi H.B.</h1>
+
+            <h2>Engineering Student & Aspiring Developer</h2>
+
+            <p>
+                I am an engineering student passionate about technology,
+                programming and building useful web applications.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Projects</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+
+            <div class="about-text">
+
+                <h3>Who Am I?</h3>
+
+                <p>
+                    I am an engineering student interested in software
+                    development, web technologies and problem solving.
+                    I enjoy learning new technologies and creating projects
+                    that solve real-world problems.
+                </p>
+
+                <p>
+                    I am continuously improving my programming and
+                    development skills through academic projects and
+                    personal projects.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>Quick Information</h3>
+
+                <p><strong>Course:</strong> Engineering</p>
+                <p><strong>Graduation:</strong> 2028</p>
+                <p><strong>Interest:</strong> Web Development</p>
+                <p><strong>Location:</strong> India</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section skills-section">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web page structure and semantic HTML.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Responsive layouts and modern UI design.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Interactive and dynamic web applications.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>React</h3>
+                <p>Component-based frontend development.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Node.js</h3>
+                <p>Backend development using JavaScript.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>MongoDB</h3>
+                <p>Database management and data storage.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <!-- Projects will come from MongoDB -->
+        <div id="projectsContainer" class="projects-container">
+            <p>Loading projects...</p>
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section education-section">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-card">
+
+            <h3>Bachelor of Engineering</h3>
+
+            <p>
+                <strong>College:</strong> Canara Engineering College
+            </p>
+
+            <p>
+                <strong>Expected Graduation:</strong> 2028
+            </p>
+
+            <p>
+                Currently pursuing engineering and developing
+                technical skills through academic and personal projects.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+            <div class="contact-info">
+
+                <h3>Let's Connect</h3>
+
+                <p>
+                    Feel free to contact me for projects,
+                    collaboration or opportunities.
+                </p>
+
+                <p>📧 Email: your-email@example.com</p>
+
+                <p>
+                    💻 GitHub:
+                    github.com/spoorthihb780-sketch
+                </p>
+
+                <p>🔗 LinkedIn: linkedin.com/in/yourusername</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Spoorthi H.B. | Personal Portfolio
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
